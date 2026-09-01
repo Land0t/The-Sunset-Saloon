@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunset Saloon Cocktail Menu</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-wrapper">
+    <h1>Search your recipe by name</h1>
+    <form id="form">
+      <input id="search" type="text" placeholder="What's your poison?" />
+      <button type="submit">Ask the Bartender</button>
+    </form>
+    <h2>Or, tell me what alcohol you have, and find something using:</h2>
+    <button id="whiskey-search">Whiskey</button>
+    <button id="tequila-search">Tequila</button>
+    <button id="rum-search">Rum</button>
+    <button id="gin-search">Gin</button>
+
+    <div id="search-results"></div>
+
+    <div id="favorites-container"></div>
+
+   <div id="modal" class="modal">
+        <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <img id="modalImage" />
+    <p id="modalCategory"></p>
+    <p id="modalInstructions"></p>
+
+    <h3>Ingredients</h3>
+    <ul id="modalIngredients"></ul>
+  </div>
+</div>
+    <div id="loading-spinner" class="spinner hidden"></div>
+    </div>
+  </body>
+</html>
