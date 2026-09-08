@@ -226,7 +226,7 @@ async function getWhiskey() {
       card.classList.add("drink-card");
 
       card.innerHTML = `
-        <button id ="favorite-btn" classList.contains("remove-btn")="favorite-btn"> Favorite this drink</button>
+        <button id="favorite-btn" classList.contains("remove-btn")="favorite-btn">❤️ Favorite</button>
 
         <h2>${drink.strDrink}</h2>
         <img src="${drink.strDrinkThumb}" alt="${drink.strDrink}">
@@ -263,6 +263,8 @@ async function getTequila() {
       card.classList.add("drink-card");
 
       card.innerHTML = `
+        <button id="favorite-btn" classList.contains("remove-btn")="favorite-btn">❤️ Favorite</button>
+
         <h2>${drink.strDrink}</h2>
         <img src="${drink.strDrinkThumb}" alt="${drink.strDrink}">
         <p><strong>Category:</strong> ${drink.strCategory}</p>
@@ -298,6 +300,8 @@ async function getGin() {
       card.classList.add("drink-card");
 
       card.innerHTML = `
+        <button id="favorite-btn" classList.contains("remove-btn")="favorite-btn">❤️ Favorite</button>
+
         <h2>${drink.strDrink}</h2>
         <img src="${drink.strDrinkThumb}" alt="${drink.strDrink}">
         <p><strong>Category:</strong> ${drink.strCategory}</p>
@@ -333,6 +337,8 @@ async function getRum() {
       card.classList.add("drink-card");
 
       card.innerHTML = `
+        <button class="favorite-btn" id="favorite-btn" classList.contains("remove-btn")="favorite-btn">❤️ Favorite</button>
+
         <h2>${drink.strDrink}</h2>
         <img src="${drink.strDrinkThumb}" alt="${drink.strDrink}">
         <p><strong>Category:</strong> ${drink.strCategory}</p>

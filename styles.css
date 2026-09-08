@@ -341,6 +341,7 @@ button[type="submit"]:hover {
 
 .recipe-card {
   background: var(--color-card-bg);
+  width: 220px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: var(--space-2);
@@ -371,8 +372,8 @@ button[type="submit"]:hover {
   width: 48px;
   height: 48px;
   box-shadow:
-    0 0 12px var(--sw-cyan),
-    0 0 24 px var(--sw-pink);
+    0 0 12px var(--sw-neon-cyan),
+    0 0 24 px var(--sw-neon-pink);
   border: 6px solid rgba(255, 255, 255, 0.2);
   border-top-color: var(--sw-cyan);
   border-radius: 50%;
@@ -385,32 +386,30 @@ button[type="submit"]:hover {
   z-index: 9999;
 }
 
-.favorite-btn {
-  background: var(--sw-pink);
-  color: var(--sw-cyan);
-  border: 2px solid var(--sw-cyan);
-  padding: 10px 16px;
-  border-radius: 6px;
-  font-weight: 600;
+#favorite-btn {
+  background: transparent;
+  border: 2px solid var(--sw-neon-pink);
+  color: var(--sw-neon-pink);
+  padding: 10px 18px;
+  border-radius: var(--sw-radius);
   cursor: pointer;
-  text-shadow: 0 0 6px var(--sw-cyan);
-  box-shadow:
-    0 0 12px var(--sw-pink),
-    inset 0 0 8px var(--sw-cyan);
-  transition: 0.25s ease;
+  font-size: 16px;
+  text-shadow: var(--sw-glow-pink);
+  transition: var(--sw-transition);
 }
 
-.favorite-btn:hover {
-  box-shadow:
-    0 0 18px var(--sw-cyan),
-    inset 0 0 23px var(--sw-pink);
+#favorite-btn:hover {
+  border-color: var(--sw-neon-cyan);
+  color: var(--sw-neon-cyan);
+  text-shadow: var(--sw-glow-cyan);
 }
 
-#results {
+#search-results {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   justify-items: center;
+  width: 100%;
 }
 .hidden {
   display: none;
