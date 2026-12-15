@@ -13,7 +13,7 @@ function App() {
   return (
     <>
      <Routes>
-      <Route path="/" element ={<HomePage/>}/>
+      <Route path="/The-Sunset-Saloon" element ={<HomePage/>}/>
       <Route path="/contact" element={<ContactPage/>}/>
       {/* :userId comes from route in address bar*/}
       <Route path="/user-profile/:userId" element={<UserProfilePage/>}/>
