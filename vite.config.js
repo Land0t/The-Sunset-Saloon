@@ -5,6 +5,9 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   base: '/The-Sunset-Saloon/',
+  build: {
+    outDir: 'docs'
+  },
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] })
