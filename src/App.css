@@ -219,81 +219,8 @@ button {
   --sw-transition: 0.25s ease;
 }
 
-/* ===========================
-   Modal Backdrop
-   =========================== */
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(10, 2, 24, 0.85);
-  backdrop-filter: blur(6px);
-  justify-content: center;
-  align-items: center;
-  animation: fadeIn var(--sw-transition);
-}
+/* // Cocktal Finder styling// */
 
-/* ===========================
-   Modal Content
-   =========================== */
-.modal-content {
-  background: var(--sw-surface);
-  padding: 20px;
-  width: 100%;
-  max-width: 450px;
-  max-height: 90vh;
-  overflow-y: auto;
-  border-radius: var(--sw-radius);
-  border: 2px solid var(--sw-neon-cyan);
-  box-shadow: var(--sw-glow-cyan);
-  position: relative;
-  animation: popIn 0.35s ease;
-  box-sizing: border-box;
-}
-
-/* ===========================
-    Open Modal
-   ==========================*/
-.modal.open {
-  display: flex;
-}
-
-/* ===========================
-   Close Button
-   =========================== */
-.close {
-  position: absolute;
-  top: 12px;
-  right: 16px;
-  font-size: 28px;
-  color: var(--sw-neon-pink);
-  cursor: pointer;
-  text-shadow: var(--sw-glow-pink);
-  transition: var(--sw-transition);
-}
-
-.close:hover {
-  color: var(--sw-neon-cyan);
-  text-shadow: var(--sw-glow-cyan);
-}
-
-/* ===========================
-   Typography
-   =========================== */
-.sw-title {
-  color: var(--sw-neon-cyan);
-  text-shadow: var(--sw-glow-cyan);
-  margin-bottom: 12px;
-}
-
-.sw-text {
-  color: var(--sw-white);
-  opacity: 0.9;
-}
-
-/* ===========================
-   Button
-   =========================== */
 .btn,
 #search,
 #whiskey-search,
@@ -415,6 +342,101 @@ button[type="submit"]:hover {
   display: none;
 }
 
+
+/* ===========================
+   Modal Backdrop
+   =========================== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 2, 24, 0.85);
+  backdrop-filter: blur(6px);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn var(--sw-transition);
+}
+
+/* ===========================
+   Modal Content
+   =========================== */
+.modal-content {
+  background: var(--sw-surface);
+  padding: 20px;
+  width: 100%;
+  max-width: 450px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: var(--sw-radius);
+  border: 2px solid var(--sw-neon-cyan);
+  box-shadow: var(--sw-glow-cyan);
+  position: relative;
+  animation: popIn 0.35s ease;
+  box-sizing: border-box;
+}
+
+/* ===========================
+    Open Modal
+   ==========================*/
+.modal.open {
+  display: flex;
+}
+
+/* ===========================
+   Close Button
+   =========================== */
+.close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 28px;
+  color: var(--sw-neon-pink);
+  cursor: pointer;
+  text-shadow: var(--sw-glow-pink);
+  transition: var(--sw-transition);
+}
+
+.close:hover {
+  color: var(--sw-neon-cyan);
+  text-shadow: var(--sw-glow-cyan);
+}
+
+/* ===========================
+   Typography
+   =========================== */
+.sw-title {
+  color: var(--sw-neon-cyan);
+  text-shadow: var(--sw-glow-cyan);
+  margin-bottom: 12px;
+}
+
+.sw-text {
+  color: var(--sw-white);
+  opacity: 0.9;
+}
+
+.drink-image-button {
+  padding: 10px 0 ;
+  border: 0;
+  background: transparent;
+}
+
+.drink-image{
+  border: 2px solid var(--sw-neon-pink);
+  border-radius: var(--sw-radius);
+  box-shadow: var(--sw-radius);
+  box-shadow: var(--sw-glow-pink);
+  transition: var(--sw-transition);
+}
+
+.drink-image-button:hover .drink-image{
+  border-color: var(--sw-neon-cyan);
+  box-shadow: var(--sw-glow-cyan);
+}
+
+.contact-links {
+  list-style: none;
+}
 /* ===========================
    Animations
    =========================== */
@@ -454,3 +476,5 @@ button[type="submit"]:hover {
     transform: translate(-50%, -50%) rotate(360deg);
   }
 }
+
+
