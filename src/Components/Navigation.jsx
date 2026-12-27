@@ -15,7 +15,7 @@ export default function Navigation() {
             <Link to="/cocktail">Head on over to the bar</Link>
           </li>
           <li>
-            <Link to="/">Go back to the entrance</Link>
+            <Link to="/The-Sunset-Saloon">Go back to the entrance</Link>
           </li>
         </ul>
       </strong>
